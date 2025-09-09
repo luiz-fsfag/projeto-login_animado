@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <meta http-equiv="X-UA-Compatible" content="IE=7">
+        <title>Login Animado</title>
+        <meta name="description" content="Esse projeto contém um login responsivo e animado, contendo opções de login e uma script e esconder e mostrar a senha">
+        <meta name="keywords" content="login, responsivo, animado">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+    </head>
+    <body>
+        <div class="container">
+            <header>Login</header>
+            <form>
+                <div class="input-field">
+                    <input type="text" required>
+                    <label>Usuário de E-Mail</label>
+                </div>
+                <div class="input-field">
+                    <input class="pswrd" type="password" required>
+                    <span class="show"></span>
+                    <label>Senha</label>
+                </div>
+                <div class="button">
+                    <div class="inner"></div>
+                    <button>LOGAR</button>
+                </div>
+            </form>
+            <div class="auth">
+                Ou logar com
+            </div>
+            <div class="links">
+                <div class="facebook">
+                    <i class="fab fa-facebook-square"><span>Facebook</span></i>
+                </div>
+                <div class="google">
+                    <i class="fab fa-google-plus-square"><span>Google</span></i>
+                </div>
+            </div>
+            <div class="signup">
+                Não é um membro? <a href="#">Cadastre-se</a>
+            </div>
+        </div>
+        <script>
+            var input = document.querySelector('.pswrd');
+            var show = document.querySelector('.show');
+            show.addEventListener('click', active);
+            function active(){
+                if(input.type === "password"){
+                    input.type = "text";
+                    show.style.color = "#1DA1F2";
+                }else{
+                    input.type = "password";
+                    show.style.color = "#111";
+                }
+            }
+        </script>
+    </body>
+</html>
